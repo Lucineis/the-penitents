@@ -39,12 +39,11 @@ function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();
  ${link?`<a class="go" href="${encodeURI(link)}" target="_blank" rel="noopener">Play ${m.short}</a>`:""}
  <p class="quote">“${m.quote.replaceAll("'","’")}”</p>
  <video src="img/banners/${m.id}.mp4" width="960" height="320" muted loop playsinline ${calm?"controls":"autoplay"} aria-label="${m.name}'s animated banner"></video>
- <h3>Who you are</h3><div class="girl"><div><b>${m.girl.name}</b><p>${m.you}. ${m.girl.look}</p></div></div>
+
  <h3>${m.room}</h3><p>${m.door}</p>
  <h3>${m.pet[0]}</h3><p>${m.pet[1]}</p>
  <h3>Tangled up with</h3>${ties(m)}${also(m)}
  <button class="copy">Copy the link to this page</button></div></div>`;
- pic("girls/"+m.id,src=>{const g=$(".girl",dlg);if(!g||dlg.className!==m.id||$("img",g))return;g.classList.add("has");g.insertAdjacentHTML("afterbegin",`<img src="${src}" alt="${m.girl.name}">`)});
  if(!dlg.open){home=scrollY;dlg.showModal()}dlg.scrollTop=0;document.title=m.name+" | The Penitents"}
 dlg.addEventListener("click",e=>{if(e.target===dlg||e.target.closest(".close"))dlg.close();
  const c=e.target.closest(".copy");if(c){const u=location.href;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>c.textContent="Link copied",()=>prompt("Copy this link:",u))}});
