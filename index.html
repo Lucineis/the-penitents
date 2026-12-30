@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Penitents</title>
+<meta name="description" content="Eight sins. Eight rooms. No happy endings.">
+<meta property="og:title" content="The Penitents">
+<meta property="og:description" content="Eight sins. Eight rooms. No happy endings.">
+<meta property="og:image" content="https://lucineis.github.io/the-penitents/img/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1a1d44">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%231a1d44' d='M4 32V15C4 8 10 4 16 0c6 4 12 8 12 15v17z'/><path fill='%23e0453c' d='M7 29V16h8v13z'/><path fill='%23f0c86a' d='M17 29V16h8v13z'/><path fill='%235f93d6' d='M8 14c1-4 4-6 8-10 4 4 7 6 8 10z'/></svg>">
+<link rel="preload" href="fonts/display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><clipPath id="arch" clipPathUnits="objectBoundingBox"><path d="M0 1V.3C0 .17.22.09.5 0 .78.09 1 .17 1 .3V1z"/></clipPath></svg>
+<header class="hero" id="top">
+<div class="title"><h1>The Penitents</h1><p>Eight sins. Eight rooms. No happy endings.</p></div>
+<div class="glass"><svg id="rose" viewBox="-232 -232 464 464" role="group" aria-label="The eight men. Pick one to meet him."></svg><div class="spill" aria-hidden="true"></div></div>
+</header>
+<main>
+<section class="stone"><div class="wrap">
+<h2>Under the cathedral, there's a door</h2>
+<p>Merrin's a cold, rainy city by the sea, and St. Jude's has been shut for ten years. It's named for the patron saint of lost causes. Go in by the crypt, and down thirty-three steps. The ninth one's worn.</p>
+<p>The club's called Contrition. Eight men own it, and every one of them lost somebody, and it was his own fault. They don't know the worst of each other. You're somebody new in each story, and you're usually the last person he should've fallen for.</p>
+<dl class="rules">
+<div><dt>No names below the stairs</dt><dd>He goes by his sin down here. For one of them, that's a relief.</dd></div>
+<div><dt>Nobody goes in without signing</dt><dd>Each man writes his own contract, with everything you want and everything you don't. He learns it by heart.</dd></div>
+<div><dt>Supper's at four in the morning</dt><dd>When the club shuts, all eight of them end up in the kitchen. They bicker about garlic. None of them would call the others his friends.</dd></div>
+<div><dt>Bingo's on the first Sunday</dt><dd>It was Sister Agnes's idea. The prize is a ham. It's been known to end in violence, usually because of the goose.</dd></div>
+</dl>
+<p class="note">They're sad stories, and they stay sad. There's grief in all of them, and in some there's drinking, illness or the death of a child. Pick your night.</p>
+</div></section>
+<div id="men"></div>
+<section class="part" id="pets"><div class="wrap"><h2>The ones who knew</h2><p class="lede">You can lie to everybody. You can't lie to a goose. Tap an animal.</p></div>
+<div class="table"><img src="img/pets.webp" width="1536" height="1024" alt="A wolfhound, a greyhound, a pit bull, a tortoise in a sweater, a goose, a one-eyed ginger cat, a parrot and a jackdaw at a candlelit table with a ham" loading="lazy"><div class="spots"></div></div>
+<div class="wrap pettext" aria-live="polite"></div></section>
+<section class="part pale" id="start"><div class="wrap"><h2>Where to start</h2><p class="lede">You can play them in any order, with one rule: save Malachy for last. His story gives away everybody else's.</p><div class="mood" role="group" aria-label="Pick a mood"></div><div class="picks" aria-live="polite"></div></div></section>
+<section class="part web" id="web"><div class="wrap"><h2>Who's tangled up with who</h2><p class="lede">They notice more than they say. Tap a man to see who he's tied to.</p><div class="webbox"><svg id="websvg" viewBox="-200 -200 400 400" role="group" aria-label="How the men are connected"></svg><div class="webtext" aria-live="polite"></div></div></div></section>
+<section class="part box" id="secrets"><div class="wrap"><h2>Confession</h2><p class="lede">The worst thing about each of them is behind his grille. Open it only if you've finished his story, or if you can't help yourself.</p><div class="secrets"></div></div></section>
+</main>
+<footer><div class="wrap"><p>The Penitents is a series of roleplay stories by Luci. It's all made up, and everybody you'll play with is an adult.</p><p><a href="#top">Back up the stairs</a></p></div></footer>
+<dialog id="prof" aria-labelledby="pname"></dialog>
+<script src="links.js"></script><script src="data.js"></script><script src="site.js"></script>
+</body></html>
