@@ -162,3 +162,20 @@ dialog::backdrop{background:#0c0d24cc}
 .barlink svg{position:static;width:22px;height:22px;fill:none;stroke:#ff6b9d;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.barlink ellipse{stroke:#ffd88f}
 .tobar{display:inline-flex;align-items:center;gap:16px;max-width:100%;margin-top:26px;padding:16px 22px 0 16px;border-radius:16px;background:#3a0d28;color:#fbeef4!important;text-align:left;text-decoration:none;border-bottom:7px solid #c58f45;line-height:1.35}
 .tobar svg{flex:none;width:58px;height:auto;margin-bottom:-1px;overflow:visible;transition:transform .25s}.tobar:hover>svg{transform:rotate(-5deg) translateY(-4px)}.tobar span{padding-bottom:14px}.tobar b{display:block;color:#ffd88f;font-size:1.15em}
+
+/* === backgrounds === */
+/* every sin gets his own leaded window, the crypt gets stone, and the confessional gets carved panels */
+.max{--glass:url(img/bg/max.svg)}.jude{--glass:url(img/bg/jude.svg)}.dominic{--glass:url(img/bg/dominic.svg)}.henrik{--glass:url(img/bg/henrik.svg)}.ansel{--glass:url(img/bg/ansel.svg)}.lachlan{--glass:url(img/bg/lachlan.svg)}.matteo{--glass:url(img/bg/matteo.svg)}.malachy{--glass:url(img/bg/malachy.svg)}
+.man,dialog{background:radial-gradient(85% 34rem at 50% 6%,color-mix(in srgb,var(--hot) 30%,transparent),transparent 75%),linear-gradient(#0000 60%,color-mix(in srgb,var(--bg) 40%,#0c0d2455)),var(--glass) 50% 0/260px 300px var(--bg)}
+.man{position:relative;box-shadow:inset 0 9px 0 -2px #0c0d24,inset 0 12px 0 -2px color-mix(in srgb,var(--hot) 55%,#0c0d24)}
+.max.man,dialog.max{background:radial-gradient(85% 34rem at 50% 6%,#fff,transparent 75%),var(--glass) 50% 0/260px 300px var(--bg)}
+.words,.info{position:relative}
+.words{padding:1.3rem 1.25rem 1.6rem;background:color-mix(in srgb,var(--bg) 90%,transparent);box-shadow:0 0 0 2px color-mix(in srgb,var(--hot) 45%,transparent),0 0 0 7px color-mix(in srgb,var(--bg) 90%,transparent),0 0 0 9px #0c0d2488}
+.info{background:color-mix(in srgb,var(--bg) 90%,transparent)}
+.hero{background:radial-gradient(60rem 40rem at 50% 45%,#3b3f8a 0,#1a1d44cc 60%,#0f1130 100%),url(img/bg/malachy.svg) 50% 0/260px 300px #1a1d44}
+.stone,.pale{background:radial-gradient(70rem 40rem at 20% 0,#f3eff6cc,transparent 70%),linear-gradient(#cfcad38c,#cfcad340),url(img/bg/stone.svg) 50% 0 #cfcad3}
+.part:not(.pale):not(.box):not(#pets){background:radial-gradient(60rem 34rem at 50% 20%,#3b3f8abf,transparent 75%),linear-gradient(#1a1d44c9,#1a1d44c9),url(img/bg/malachy.svg) 50% 0/260px 300px #1a1d44}
+#pets{background:radial-gradient(60rem 36rem at 50% 40%,#8a3524aa,transparent 75%),url(img/bg/cloth.svg) 50% 0 #3a1420}
+.box{background:radial-gradient(60rem 40rem at 50% 0,#8a522f99,transparent 70%),url(img/bg/wood.svg) 50% 0 #4a2a1a}
+footer{background:linear-gradient(#0c0d24b0,#0c0d24e0),url(img/bg/malachy.svg) 50% 0/260px 300px #1a1d44}
+@media(min-width:800px){.words{padding:2rem 2rem 2.3rem}}
