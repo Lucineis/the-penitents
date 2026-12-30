@@ -23,7 +23,6 @@ a{color:inherit}
 :focus-visible{outline:3px solid var(--hot);outline-offset:3px}
 .wrap{width:min(100% - 2.5rem,66rem);margin-inline:auto}
 
-.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;gap:1.6rem;padding:1.5rem 0 5rem;overflow:hidden;text-align:center}
 .title,.glass{position:relative}
 .title{z-index:1;padding:0 1rem}
 .hero h1{font-size:clamp(3.1rem,14.4vw,6rem);letter-spacing:-.03em}
@@ -138,7 +137,6 @@ dialog::backdrop{background:#0c0d24cc}
 .copy{border:2px solid var(--hot);padding:.6rem 1.1rem;margin-top:2.4rem}
 
 @media(min-width:800px){
- .hero{display:grid;grid-template-columns:1fr 1.15fr;align-items:center;justify-content:normal;text-align:left;padding:2rem max(2.5rem,calc((100vw - 78rem)/2))}
  .hero h1{font-size:clamp(4.5rem,9vw,8.5rem);line-height:.9}
  .title{padding:0}.title p{font-size:1.6rem;margin-top:1.4rem}
  #rose{width:min(100%,88vh);margin:0 auto}
@@ -172,10 +170,34 @@ dialog::backdrop{background:#0c0d24cc}
 .words,.info{position:relative}
 .words{padding:1.3rem 1.25rem 1.6rem;background:color-mix(in srgb,var(--bg) 90%,transparent);box-shadow:0 0 0 2px color-mix(in srgb,var(--hot) 45%,transparent),0 0 0 7px color-mix(in srgb,var(--bg) 90%,transparent),0 0 0 9px #0c0d2488}
 .info{background:color-mix(in srgb,var(--bg) 90%,transparent)}
-.hero{background:radial-gradient(60rem 40rem at 50% 45%,#3b3f8a 0,#1a1d44cc 60%,#0f1130 100%),url(img/bg/malachy.svg) 50% 0/260px 300px #1a1d44}
+.dial{background:radial-gradient(60rem 40rem at 50% 45%,#3b3f8a 0,#1a1d44cc 60%,#0f1130 100%),url(img/bg/malachy.svg) 50% 0/260px 300px #1a1d44}
 .stone,.pale{background:radial-gradient(70rem 40rem at 20% 0,#f3eff6cc,transparent 70%),linear-gradient(#cfcad38c,#cfcad340),url(img/bg/stone.svg) 50% 0 #cfcad3}
 .part:not(.pale):not(.box):not(#pets){background:radial-gradient(60rem 34rem at 50% 20%,#3b3f8abf,transparent 75%),linear-gradient(#1a1d44c9,#1a1d44c9),url(img/bg/malachy.svg) 50% 0/260px 300px #1a1d44}
 #pets{background:radial-gradient(60rem 36rem at 50% 40%,#8a3524aa,transparent 75%),url(img/bg/cloth.svg) 50% 0 #3a1420}
 .box{background:radial-gradient(60rem 40rem at 50% 0,#8a522f99,transparent 70%),url(img/bg/wood.svg) 50% 0 #4a2a1a}
 footer{background:linear-gradient(#0c0d24b0,#0c0d24e0),url(img/bg/malachy.svg) 50% 0/260px 300px #1a1d44}
 @media(min-width:800px){.words{padding:2rem 2rem 2.3rem}}
+
+/* painted crypt at the top. Every petal in the window is a man, and the wheel of faces is right below */
+.hero{overflow:hidden;background:#05071c;color:#f3f0fb}
+.stage{position:relative}.stage img{display:block;width:100%;height:auto}
+.wicks i{position:absolute;width:7%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(#ffcf7a80,#ff9a2e2b 42%,#ff8a0000 70%);mix-blend-mode:screen;animation:gutter 6s infinite;pointer-events:none}
+@keyframes gutter{0%,41%,46%,70%,100%{opacity:1}43%{opacity:.3}73%{opacity:.55}}
+.petals a{position:absolute;width:5.6%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;display:grid;place-items:center;text-decoration:none;transition:background .2s}
+.petals a:hover,.petals a:focus-visible{background:radial-gradient(closest-side,#ffffffa6,#fff0)}
+.petals b{opacity:0;white-space:nowrap;font-size:clamp(.9rem,1.35vw,1.4rem);line-height:1;padding:.3em .7em .4em;background:#0c0d24e6;color:#fff;transition:opacity .2s}.petals a:hover,.petals a:focus-visible{z-index:2}.petals a:hover b,.petals a:focus-visible b{opacity:1}
+.hero h1{text-shadow:0 0 24px #05071c,0 2px 4px #05071c}
+.dial{position:relative;overflow:hidden;text-align:center;padding:3rem 0 5rem}
+.dial>p{position:relative;z-index:1;padding:0 1.25rem;font:800 1.55rem/1.2 Texturina,serif;text-wrap:balance}
+#rose{width:min(100vw,82svh,44rem);margin:2.2rem auto 0}
+@media(max-width:799px){
+ .hero{text-align:center;padding-bottom:2.2rem}
+ .stage{width:165vw;margin-left:-65vw;-webkit-mask:linear-gradient(#000 74%,#0000);mask:linear-gradient(#000 74%,#0000)}.petals{display:none}
+ .title{margin-top:-15vw}
+ .dial{padding-top:2.4rem}
+}
+@media(min-width:800px){
+ .title{position:absolute;left:4.4vw;top:18vw;width:35vw}.hero h1{font-size:7.9vw;line-height:.92}.title p{font-size:clamp(1.1rem,1.65vw,2rem);margin-top:1.4vw}
+ .dial>p{font-size:2.2rem}
+}
+@media(prefers-reduced-motion:reduce){.wicks i{animation:none}}
