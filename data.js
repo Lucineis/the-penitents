@@ -57,7 +57,7 @@ window.MEN=[
  ties:{lachlan:"Has smelled another man's cologne on Jude, and told Lachlan. Lachlan said to leave it.",jude:"His nose is never wrong. He wishes it was.",malachy:"The only person he's told about the phone."}},
 {id:"malachy",last:true,sin:"The Confessor",name:"Malachy Byrne",short:"Malachy",title:"who started all of it",age:52,glass:"#f0c86a",moods:[],
  hook:"He's heard everybody's sins. You're about to hear his.",
- about:"He was the priest at St. Jude's, and he's gentle, funny and kind. He founded the club, he picked the other seven, and they love him like a father. You sat down in the old confessional one wet night because you thought it was empty. You told it about the priest who let your sister die.",
+ about:"He was the priest at St. Jude's, and he's gentle, funny and kind. He founded the club, he picked all the others, and they love him like a father. You sat down in the old confessional one wet night because you thought it was empty. You told it about the priest who let your sister die.",
  quote:"Go on. I'm not going anywhere. I never do.",
  you:"The voice in the box",girl:{name:"Josephine Hartley",look:"A deep cherry red bob, one pale gold eye and one smoky blue. She answers 911 calls, and she's never told anybody to wait."},
  room:"The Eighth Room",door:"A plain black door at the end of the passage. One candle, a kneeler, and an old oak confessional with a brass grille.",
@@ -81,5 +81,5 @@ window.SECRETS=[
 ["ansel","What do you still owe?","Nothing. It was paid off in November, and he's been making up the interest ever since, because the day it says zero, you can go. He's got a storybook upstairs with one chapter left in it. His daughter waited up for it for nineteen weeks."],
 ["lachlan","What's in the cupboard?","The bottle that was in the van the day he crashed it with his little boy inside. Finn lived, and he lost a leg. The seven-year coin's a lie, too. It's been three and a half. Now Finn's asked to see him, and he hasn't written back."],
 ["matteo","Why won't he kiss you?","Ines rang him three times on the night she died, and he was with somebody else, and he turned the phone over. He kissed her goodnight when he got in. She'd been dead for hours. There's a voicemail, and it's fifty-two seconds long. He's never played it."],
-["malachy","What did he know?","All of it. Before every one of the seven, somebody came and told him, and he said to give it time. He'd already left the priesthood, so there wasn't a seal to keep. The priest who let your sister die was him. And he's got until the end of the year."]
+["malachy","What did he know?","All of it. Before every one of them, somebody came and told him, and he said to give it time. He'd already left the priesthood, so there wasn't a seal to keep. The priest who let your sister die was him. And he's got until the end of the year."]
 ];
