@@ -206,3 +206,11 @@ footer{background:linear-gradient(#0c0d24b0,#0c0d24e0),url(img/bg/malachy.svg) 5
 .tobar>img{flex:none;width:auto;height:124px;margin:0 0 -1px;border:0;border-radius:0;box-shadow:none;background:none;filter:drop-shadow(0 3px 5px #0007);transition:transform .25s}.tobar:hover>img{transform:rotate(-5deg) translateY(-4px)}
 /* tapping fast is just tapping: no double-tap zoom on phones (pinching still works) */
 html,a,button,summary,label,input,[role=button]{touch-action:manipulation}
+
+
+/* === nights only: no white sections, easy on the eyes in a dark room === */
+.max{--bg:#272f42;--ink:#eaeef7;--hot:#bfd0f2}.ansel{--bg:#6a480b;--ink:#fff3d6;--hot:#ffd978}
+.man,dialog{background-blend-mode:normal,normal,multiply,normal}
+.max.man,dialog.max{background:radial-gradient(85% 34rem at 50% 6%,#5b6b91,transparent 75%),var(--glass) 50% 0/260px 300px var(--bg);background-blend-mode:normal,multiply,normal}
+.stone,.pale{background:radial-gradient(70rem 40rem at 20% 0,#453f63cc,transparent 70%),url(img/bg/stone.svg) 50% 0 #2b2842;background-blend-mode:normal,multiply,normal;color:#eeebf6;--hot:#ffb1c2;--bg:#2b2842;--ink:#eeebf6}
+.mood button{border-color:#eeebf6}.mood button[aria-pressed=true]{background:#f0c86a;border-color:#f0c86a;color:#1a1d44}.rules dt{color:#ffb1c2}
