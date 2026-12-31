@@ -201,3 +201,6 @@ footer{background:linear-gradient(#0c0d24b0,#0c0d24e0),url(img/bg/malachy.svg) 5
  .dial>p{font-size:2.2rem}
 }
 @media(prefers-reduced-motion:reduce){.wicks i{animation:none}}
+
+/* the painted bottle, straight off the bar */
+.tobar>img{flex:none;width:auto;height:124px;margin:0 0 -1px;border:0;border-radius:0;box-shadow:none;background:none;filter:drop-shadow(0 3px 5px #0007);transition:transform .25s}.tobar:hover>img{transform:rotate(-5deg) translateY(-4px)}
