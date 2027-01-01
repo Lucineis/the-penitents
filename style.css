@@ -284,3 +284,19 @@ dialog.framed h2{text-align:left;color:var(--hot)}
 @media(min-width:800px){.man.framed{grid-template-columns:19.5rem 22rem;gap:2.6rem}.man.framed .arch,.man.framed .words{width:100%;margin:0}}
 footer{background:linear-gradient(#0009,#000c),url(img/frames/malachy-mid.webp) 50% 0/max(114vw,66rem) auto,#0d0d11}
 @media(min-width:800px){.man.framed:nth-child(even){grid-template-columns:22rem 19.5rem}.man.framed .words h2{font-size:4rem}.man.framed.malachy .words h2{font-size:3.1rem}}
+
+/* crisp painted walls for big screens, phones keep the small ones */
+@media(min-width:1000px){
+.f-stone{--f1:url(img/frames/stone-top-xl.webp);--f2:url(img/frames/stone-mid-xl.webp);--f3:url(img/frames/stone-bot-xl.webp)}
+.f-night{--f1:url(img/frames/night-top-xl.webp);--f2:url(img/frames/night-mid-xl.webp);--f3:url(img/frames/night-bot-xl.webp)}
+.f-damask{--f1:url(img/frames/damask-top-xl.webp);--f2:url(img/frames/damask-mid-xl.webp);--f3:url(img/frames/damask-bot-xl.webp)}
+.f-oak{--f1:url(img/frames/oak-top-xl.webp);--f2:url(img/frames/oak-mid-xl.webp);--f3:url(img/frames/oak-bot-xl.webp)}
+.f-max{--f1:url(img/frames/max-top-xl.webp);--f2:url(img/frames/max-mid-xl.webp);--f3:url(img/frames/max-bot-xl.webp)}
+.f-jude{--f1:url(img/frames/jude-top-xl.webp);--f2:url(img/frames/jude-mid-xl.webp);--f3:url(img/frames/jude-bot-xl.webp)}
+.f-dominic{--f1:url(img/frames/dominic-top-xl.webp);--f2:url(img/frames/dominic-mid-xl.webp);--f3:url(img/frames/dominic-bot-xl.webp)}
+.f-henrik{--f1:url(img/frames/henrik-top-xl.webp);--f2:url(img/frames/henrik-mid-xl.webp);--f3:url(img/frames/henrik-bot-xl.webp)}
+.f-ansel{--f1:url(img/frames/ansel-top-xl.webp);--f2:url(img/frames/ansel-mid-xl.webp);--f3:url(img/frames/ansel-bot-xl.webp)}
+.f-lachlan{--f1:url(img/frames/lachlan-top-xl.webp);--f2:url(img/frames/lachlan-mid-xl.webp);--f3:url(img/frames/lachlan-bot-xl.webp)}
+.f-matteo{--f1:url(img/frames/matteo-top-xl.webp);--f2:url(img/frames/matteo-mid-xl.webp);--f3:url(img/frames/matteo-bot-xl.webp)}
+.f-malachy{--f1:url(img/frames/malachy-top-xl.webp);--f2:url(img/frames/malachy-mid-xl.webp);--f3:url(img/frames/malachy-bot-xl.webp)}
+}
