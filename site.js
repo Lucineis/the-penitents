@@ -1,3 +1,4 @@
+const framed=id=>FRAMED.includes(id)?" framed f-"+id:"";
 const $=(s,r=document)=>r.querySelector(s),by=id=>MEN.find(m=>m.id===id);
 const pt=(r,a)=>[r*Math.sin(a),-r*Math.cos(a)].map(n=>n.toFixed(1)).join(" ");
 const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -18,7 +19,7 @@ const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
   labels+=`<text><textPath href="#t${i}" startOffset="50%">${m.sin}</textPath></text>`});
  $("#rose").innerHTML=`<defs>${defs}</defs>${panes}<circle class="lead rim" r="201"/>${labels}`}
 
-$("#men").innerHTML=MEN.map((m,i)=>`<section class="man ${m.id}"><div class="arch"><img src="img/men/${m.id}.webp" alt="${m.name}" width="1024" height="1536" ${i?'loading="lazy"':""}></div><div class="words"><h2>${m.sin}</h2><p class="who">${m.name}, ${m.title}</p><p class="hook">${m.hook}</p><p class="where">${m.room}. ${m.door}</p><button class="go" data-man="${m.id}">Meet ${m.short}</button></div></section>`).join("");
+$("#men").innerHTML=MEN.map((m,i)=>`<section class="man ${m.id}${framed(m.id)}"><div class="arch"><img src="img/men/${m.id}.webp" alt="${m.name}" width="1024" height="1536" ${i?'loading="lazy"':""}></div><div class="words"><h2>${m.sin}</h2><p class="who">${m.name}, ${m.title}</p><p class="hook">${m.hook}</p><p class="where">${m.room}. ${m.door}</p><button class="go" data-man="${m.id}">Meet ${m.short}</button></div></section>`).join("");
 
 document.addEventListener("click",e=>{const b=e.target.closest("[data-man]");if(b)location.hash=b.dataset.man});
 const ties=m=>`<ul class="ties">${Object.entries(m.ties).map(([k,v])=>`<li><button data-man="${k}">${by(k).short}</button><br>${v}</li>`).join("")}</ul>`;
@@ -32,7 +33,7 @@ function pic(path,cb){if(path in found){found[path]&&cb(found[path]);return}
 
 const dlg=$("#prof");let home=0;
 function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();return}
- const link=(window.BOT_LINKS||{})[m.id];dlg.className=m.id;
+ const link=(window.BOT_LINKS||{})[m.id];dlg.className=m.id+framed(m.id);
  dlg.innerHTML=`<div class="bar"><button class="close">Close</button></div><div class="prof"><div class="pic"><img src="img/men/${m.id}.webp" alt="${m.name}"></div><div class="info">
  <h2 id="pname" tabindex="-1" autofocus>${m.name}</h2><p class="who">${m.last?"The Confessor":m.sin+", "+m.title}. He's ${m.age}.</p><p class="hook">${m.hook}</p><p>${m.about}</p>
  ${m.last?'<p class="warn">Play him last. His story gives away everybody else\'s.</p>':""}

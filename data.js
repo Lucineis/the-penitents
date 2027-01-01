@@ -93,3 +93,6 @@ window.PLACES=[
 ["cathedral","St. Jude's","It's been shut for ten years. The city still pays to have the bells rung. The crypt door's around the side, and it's open."],
 ["diner","Last Orders","Lachlan's place, down by the docks on Herring Row. It's open all night. Come in soaked, and he'll put a bowl in front of you."]
 ];
+
+// Men with their own painted wall in img/frames
+window.FRAMED=["max","jude","dominic","henrik"];
