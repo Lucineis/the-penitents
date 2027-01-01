@@ -85,7 +85,7 @@ window.SECRETS=[
 ];
 
 // The plan of the club. Add an id to PLACE_PICS once img/places/ID.webp and ID-small.webp are there.
-window.PLACE_PICS=["ansel","lachlan","matteo","malachy"];
+window.PLACE_PICS=["ansel","lachlan","matteo","malachy","cathedral","passage","kitchen","diner"];
 window.PLACES=[
 ["malachy","The Eighth Room"],["max","The White Room"],["ansel","The Vault"],["jude","The Mirror Room"],["lachlan","The Larder"],["dominic","The Corner"],["matteo","The Dark Room"],["henrik","The Still Room"],
 ["kitchen","The kitchen","Four in the morning, and the club's shut. Lachlan cooks, Dominic washes up, and Henrik eats lying down. There's a chair for everybody, and there's one man who never sits in his."],
