@@ -95,4 +95,4 @@ window.PLACES=[
 ];
 
 // Men with their own painted wall in img/frames
-window.FRAMED=["max","jude","dominic","henrik"];
+window.FRAMED=["max","jude","dominic","henrik","ansel","lachlan","matteo","malachy"];

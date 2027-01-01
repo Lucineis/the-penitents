@@ -271,6 +271,10 @@ html,a,button,summary,label,input,[role=button]{touch-action:manipulation}
 .f-jude{--f1:url(img/frames/jude-top.webp);--f2:url(img/frames/jude-mid.webp);--f3:url(img/frames/jude-bot.webp);--wall:#031710;--open:0.25;--sill:0.37}
 .f-dominic{--f1:url(img/frames/dominic-top.webp);--f2:url(img/frames/dominic-mid.webp);--f3:url(img/frames/dominic-bot.webp);--wall:#21060b;--open:0.3;--sill:0.4}
 .f-henrik{--f1:url(img/frames/henrik-top.webp);--f2:url(img/frames/henrik-mid.webp);--f3:url(img/frames/henrik-bot.webp);--wall:#101018;--open:0.27;--sill:0.44}
+.f-ansel{--f1:url(img/frames/ansel-top.webp);--f2:url(img/frames/ansel-mid.webp);--f3:url(img/frames/ansel-bot.webp);--wall:#0c0c0e;--open:0.26;--sill:0.42}
+.f-lachlan{--f1:url(img/frames/lachlan-top.webp);--f2:url(img/frames/lachlan-mid.webp);--f3:url(img/frames/lachlan-bot.webp);--wall:#160a06;--open:0.2;--sill:0.4}
+.f-matteo{--f1:url(img/frames/matteo-top.webp);--f2:url(img/frames/matteo-mid.webp);--f3:url(img/frames/matteo-bot.webp);--wall:#1c0718;--open:0.3;--sill:0.49}
+.f-malachy{--f1:url(img/frames/malachy-top.webp);--f2:url(img/frames/malachy-mid.webp);--f3:url(img/frames/malachy-bot.webp);--wall:#0d0d11;--open:0.32;--sill:0.44}
 .man.framed{box-shadow:none}
 .man.framed .arch{width:min(100% - 6.4rem,25rem)}.man.framed .words{width:min(100% - 5.2rem,27rem);margin:1.6rem auto 0;max-width:none;background:radial-gradient(closest-side,color-mix(in srgb,var(--wall) 82%,transparent) 62%,transparent)}
 .man.framed .words h2{color:var(--hot);font-size:clamp(3.3rem,15vw,5rem)}.man.framed.malachy .words h2{font-size:clamp(2.4rem,10vw,3.4rem)}
@@ -278,3 +282,5 @@ dialog.framed.framed.framed{padding:0;overflow-y:auto;background:var(--f2) 50% 0
 dialog.framed .info{background:linear-gradient(color-mix(in srgb,var(--wall) 55%,transparent),color-mix(in srgb,var(--wall) 55%,transparent))}
 dialog.framed h2{text-align:left;color:var(--hot)}
 @media(min-width:800px){.man.framed{grid-template-columns:19.5rem 22rem;gap:2.6rem}.man.framed .arch,.man.framed .words{width:100%;margin:0}}
+footer{background:linear-gradient(#0009,#000c),url(img/frames/malachy-mid.webp) 50% 0/max(114vw,66rem) auto,#0d0d11}
+@media(min-width:800px){.man.framed:nth-child(even){grid-template-columns:22rem 19.5rem}.man.framed .words h2{font-size:4rem}.man.framed.malachy .words h2{font-size:3.1rem}}
