@@ -83,3 +83,13 @@ window.SECRETS=[
 ["matteo","Why won't he kiss you?","Ines rang him three times on the night she died, and he was with somebody else, and he turned the phone over. He kissed her goodnight when he got in. She'd been dead for hours. There's a voicemail, and it's fifty-two seconds long. He's never played it."],
 ["malachy","What did he know?","All of it. Before every one of them, somebody came and told him, and he said to give it time. He'd already left the priesthood, so there wasn't a seal to keep. The priest who let your sister die was him. And he's got until the end of the year."]
 ];
+
+// The plan of the club. Add an id to PLACE_PICS once img/places/ID.webp and ID-small.webp are there.
+window.PLACE_PICS=["ansel","lachlan","matteo","malachy"];
+window.PLACES=[
+["malachy","The Eighth Room"],["max","The White Room"],["ansel","The Vault"],["jude","The Mirror Room"],["lachlan","The Larder"],["dominic","The Corner"],["matteo","The Dark Room"],["henrik","The Still Room"],
+["kitchen","The kitchen","Four in the morning, and the club's shut. Lachlan cooks, Dominic washes up, and Henrik eats lying down. There's a chair for everybody, and there's one man who never sits in his."],
+["passage","The passage","Down thirty-three steps, and there they are. Every door's a different color, so you'll know whose it is. The black one's right at the end."],
+["cathedral","St. Jude's","It's been shut for ten years. The city still pays to have the bells rung. The crypt door's around the side, and it's open."],
+["diner","Last Orders","Lachlan's place, down by the docks on Herring Row. It's open all night. Come in soaked, and he'll put a bowl in front of you."]
+];

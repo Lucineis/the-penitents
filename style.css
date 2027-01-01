@@ -214,3 +214,16 @@ html,a,button,summary,label,input,[role=button]{touch-action:manipulation}
 .max.man,dialog.max{background:radial-gradient(85% 34rem at 50% 6%,#5b6b91,transparent 75%),var(--glass) 50% 0/260px 300px var(--bg);background-blend-mode:normal,multiply,normal}
 .stone,.pale{background:radial-gradient(70rem 40rem at 20% 0,#453f63cc,transparent 70%),url(img/bg/stone.svg) 50% 0 #2b2842;background-blend-mode:normal,multiply,normal;color:#eeebf6;--hot:#ffb1c2;--bg:#2b2842;--ink:#eeebf6}
 .mood button{border-color:#eeebf6}.mood button[aria-pressed=true]{background:#f0c86a;border-color:#f0c86a;color:#1a1d44}.rules dt{color:#ffb1c2}
+
+/* === the plan of the club === */
+.plan{display:grid;gap:1.6rem;margin-top:1.8rem}
+#plan{display:block;width:100%;max-width:30rem;margin:auto;overflow:visible}
+.spot{cursor:pointer}.spot:focus{outline:0}
+.spot .wall{fill:none;stroke:var(--c);stroke-opacity:.6;stroke-width:3}
+.spot.on .wall{stroke:#fff;stroke-opacity:1;stroke-width:5}.spot:focus-visible .wall{stroke:#f0c86a;stroke-opacity:1;stroke-width:6}
+.spot text{fill:#f3f0fb;font:800 15.5px Texturina,serif;text-anchor:middle}
+.step{stroke:#f3f0fb;stroke-opacity:.35;stroke-width:2}
+.look{min-height:30rem}.look img,.info .room{display:block;width:100%;height:auto}
+.look h3{font-size:2.2rem;color:var(--hot);margin-top:1.1rem}.look p{max-width:35rem;margin-top:.5rem}
+.info .room{margin-top:.9rem}
+@media(min-width:800px){.plan{grid-template-columns:minmax(0,26rem) minmax(0,1fr);gap:3.5rem;align-items:start}.look{min-height:0}}

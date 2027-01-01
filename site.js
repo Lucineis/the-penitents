@@ -40,7 +40,7 @@ function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();
  <p class="quote">“${m.quote.replaceAll("'","’")}”</p>
  <video src="img/banners/${m.id}.mp4" width="960" height="320" muted loop playsinline ${calm?"controls":"autoplay"} aria-label="${m.name}'s animated banner"></video>
 
- <h3>${m.room}</h3><p>${m.door}</p>
+ <h3>${m.room}</h3>${PLACE_PICS.includes(m.id)?`<img class="room" src="img/places/${m.id}.webp" alt="${m.room}" width="760" height="500" loading="lazy">`:""}<p>${m.door}</p>
  <h3>${m.pet[0]}</h3><p>${m.pet[1]}</p>
  <h3>Tangled up with</h3>${ties(m)}${also(m)}
  <button class="copy">Copy the link to this page</button></div></div>`;
@@ -72,3 +72,18 @@ for(const k in MOODS){const b=document.createElement("button");b.dataset.k=k;b.t
 
 $(".secrets").innerHTML=SECRETS.map(([id,q,a])=>`<button class="door ${id}" aria-expanded="false"><b>${q}</b><span class="slot"><span class="truth">${a}</span><span class="grille"><span>Spoils ${by(id).short}. Tap to open.</span></span></span></button>`).join("");
 $(".secrets").addEventListener("click",e=>{const d=e.target.closest(".door");if(d)d.setAttribute("aria-expanded",d.getAttribute("aria-expanded")!=="true")});
+
+// The plan: rooms on both sides of the passage, and the black door at the end
+{const box={malachy:[115,8,170,102],max:[14,122,142,92],ansel:[244,122,142,92],jude:[14,226,142,92],lachlan:[244,226,142,92],dominic:[14,330,142,92],matteo:[244,330,142,92],henrik:[14,434,142,92],kitchen:[244,434,142,92],passage:[168,122,64,404],cathedral:[14,552,180,92],diner:[206,552,180,92]};
+ const glass={kitchen:"#c9783a",passage:"#8d86b5",cathedral:"#8fa3e0",diner:"#e09a4a"},has=id=>PLACE_PICS.includes(id);
+ const shown=PLACES.filter(([id])=>by(id)||id==="kitchen"||id==="passage"||has(id)),svg=$("#plan");
+ svg.innerHTML=shown.map(([id,name])=>{const [x,y,w,h]=box[id],c=glass[id]||by(id).glass,tall=id==="passage";
+  const d=id==="malachy"?`M${x} ${y+h}V${y+52}C${x} ${y+20} ${x+44} ${y+8} ${x+w/2} ${y}C${x+w-44} ${y+8} ${x+w} ${y+20} ${x+w} ${y+52}V${y+h}Z`:`M${x} ${y}h${w}v${h}h${-w}Z`;
+  const pic=has(id)?`<image href="img/places/${id}-small.webp" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice" clip-path="url(#p-${id})"/>`:`<path d="${d}" fill="${c}" fill-opacity=".22"/>`;
+  const steps=tall?Array.from({length:7},(_,i)=>`<path class="step" d="M${x+8} ${y+h-12-i*9}h${w-16}"/>`).join(""):"";
+  const label=tall?`<text transform="translate(${x+w/2+6} ${y+h/2-40}) rotate(-90)">${name}</text>`:`<rect x="${x}" y="${y+h-27}" width="${w}" height="27" fill="#0c0d24" fill-opacity=".82"/><text x="${x+w/2}" y="${y+h-8}">${name}</text>`;
+  return `<g class="spot" role="button" tabindex="0" data-place="${id}" aria-label="${name}" style="--c:${c}"><clipPath id="p-${id}"><path d="${d}"/></clipPath><path d="${d}" fill="#10122e"/>${pic}${steps}${label}<path class="wall" d="${d}"/></g>`}).join("");
+ if(!has("cathedral")&&!has("diner"))svg.setAttribute("viewBox","0 0 400 534");
+ const look=id=>{const p=PLACES.find(q=>q[0]===id),m=by(id);svg.querySelectorAll(".spot").forEach(g=>{const on=g.dataset.place===id;g.classList.toggle("on",on);g.setAttribute("aria-pressed",on)});
+  $(".look").innerHTML=`${has(id)?`<img src="img/places/${id}.webp" alt="${p[1]}" width="760" height="500">`:""}<h3>${p[1]}</h3><p>${m?m.door:p[2]}</p>${m?`<p class="also">It belongs to <button data-man="${id}">${m.short}</button></p>`:""}`};
+ svg.querySelectorAll(".spot").forEach(g=>{g.onclick=()=>look(g.dataset.place);g.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();look(g.dataset.place)}}});look("ansel")}
